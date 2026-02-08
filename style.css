@@ -1,0 +1,260 @@
+/* Professional Minimalist Design */
+:root {
+    --bg: #0a0a0a;
+    --text: #e0e0e0;
+    --accent: #444;
+    --border: #222;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    padding: 40px 0;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 80px;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 600;
+    letter-spacing: -1px;
+    font-size: 1.2rem;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+    font-weight: 500;
+}
+
+nav a:hover {
+    opacity: 1;
+    color: #fff;
+}
+
+/* Sections */
+.hero {
+    padding: 60px 0 100px;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: 300;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    letter-spacing: -2px;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: #888;
+    font-weight: 300;
+}
+
+.grid-section {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    margin-bottom: 100px;
+    padding-top: 40px;
+    border-top: 1px solid var(--border);
+}
+
+.label {
+    font-size: 0.85rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Info Blocks (Journey) */
+.info-block {
+    margin-bottom: 30px;
+    padding-left: 20px;
+    border-left: 2px solid var(--border);
+}
+
+.info-block h3 {
+    font-size: 1.1rem;
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+/* Skills Tags */
+.tag-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tag {
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    color: #ccc;
+    transition: all 0.3s ease;
+}
+
+.tag:hover {
+    border-color: #fff;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Interest List (Unique Style) */
+.section-intro {
+    margin-bottom: 25px;
+    color: #888;
+}
+
+.interest-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    list-style: none;
+}
+
+.interest-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #1a1a1a;
+    color: #bbb;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.interest-list li:hover {
+    color: #fff;
+    padding-left: 5px;
+    transition: padding 0.2s;
+}
+
+/* Form */
+.form-intro {
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+form {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+input {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 12px 15px;
+    font-family: inherit;
+    flex: 1;
+    outline: none;
+    font-size: 1rem;
+}
+
+input:focus {
+    border-color: #666;
+}
+
+button {
+    background: var(--text);
+    color: var(--bg);
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #fff;
+}
+
+#msg-list div {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+#msg-list strong {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    color: #fff;
+}
+
+#status {
+    margin-left: 10px;
+    align-self: center;
+    font-size: 0.9rem;
+}
+
+footer {
+    padding: 40px 0;
+    border-top: 1px solid var(--border);
+    color: #444;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+    .grid-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 60px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    .header-flex {
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+    }
+
+    nav a {
+        margin-left: 0;
+        margin-right: 20px;
+    }
+
+    .interest-list {
+        grid-template-columns: 1fr 1fr;
+    }
+}

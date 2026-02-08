@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Kuruvilla | Portfolio</title>
+    <!-- Professional Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <!-- Logo -->
+            <div class="logo">Maria K.</div>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#journey">Journey</a>
+                <a href="#skills">Skills</a>
+                <a href="#interests">Interests</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero -->
+        <section class="hero">
+            <h1>Maria Kuruvilla</h1>
+            <p class="subtitle">Aspiring Programmer & Tech Enthusiast from Kochi, Kerala.</p>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="grid-section">
+            <div class="label">01 / About Me</div>
+            <div class="content">
+                <p>Hello! I'm Maria, based in the beautiful city of Kochi, Kerala. I specialize in building user-centric
+                    solutions. With a focus on minimalism and logical efficiency, I turn complex requirements into clean
+                    code.</p>
+            </div>
+        </section>
+
+        <!-- Education & Journey -->
+        <section id="journey" class="grid-section">
+            <div class="label">02 / Journey</div>
+            <div class="content">
+                <div class="info-block">
+                    <h3>Current Status</h3>
+                    <p>Pursuing a <strong>Bachelor of Computer Applications (BCA)</strong> at <em>Kristu Jayanti
+                            University</em>.</p>
+                </div>
+                <div class="info-block">
+                    <h3>Future Goal</h3>
+                    <p>To become a successful programmer and contribute to innovative software solutions that solve
+                        real-world problems.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills (Coding Knowledge) -->
+        <section id="skills" class="grid-section">
+            <div class="label">03 / Tech Stack</div>
+            <div class="content">
+                <div class="tag-container">
+                    <span class="tag">C Language</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interests (Unique Style) -->
+        <section id="interests" class="grid-section">
+            <div class="label">04 / Interests</div>
+            <div class="content">
+                <p class="section-intro">Beyond the code, here is what fuels my creativity.</p>
+                <ul class="interest-list">
+                    <li>📸 Photography</li>
+                    <li>🧁 Baking</li>
+                    <li>✒️ Reading & Writing</li>
+                    <li>🌍 Exploring & Travelling</li>
+                    <li>🎨 Painting</li>
+                    <li>🎬 Watching Movies</li>
+                    <li>🎵 Music</li>
+                    <li>🗣️ Communications</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Guestbook -->
+        <section id="contact" class="grid-section">
+            <div class="label">05 / Guestbook</div>
+            <div class="content">
+                <p class="form-intro">Leave a permanent note on my digital wall.</p>
+                <form id="msg-form">
+                    <input type="text" id="name" placeholder="Your Name" required autocomplete="off">
+                    <input type="text" id="message" placeholder="Message" required autocomplete="off">
+                    <button type="submit">Sign Guestbook</button>
+                    <div id="status"></div>
+                </form>
+
+                <div id="msg-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Maria Kuruvilla. Crafted with care.</p>
+        </div>
+    </footer>
+
+    <!-- Firestore Logic -->
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
